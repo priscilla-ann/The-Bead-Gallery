@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | The Bead Gallery</title>
+    <link rel="stylesheet" href="cart.css">
+    <script src="cart.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>THE BEAD GALLERY</h1>
+        <p>Your Shopping Cart</p>
+    </header>
+      <nav>
+            <a href="home.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact us.html">Contact Us</a>
+            <a href="profile.html">Profile</a>
+            <a href="cart.html" id="cart-link" class="cart-button" aria-label="Open shopping cart">
+                <span>Cart</span>
+                <span id="cart-count" class="cart-badge">0</span>
+            </a>
+        </nav>
+
+    <main>
+
+        <h2>My Cart</h2>
+
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="cart-summary">
+            <h3>Total: GH₵ <span id="cart-total">0.00</span></h3>
+            <a href="shop.html" class="continue-shopping">Continue Shopping</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Bead Gallery. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

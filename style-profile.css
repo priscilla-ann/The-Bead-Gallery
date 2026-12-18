@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(241, 221, 225);
+}
+
+header{
+    background-color: rgb(235, 170, 181);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    font-size: 30px;
+    letter-spacing: 2.5px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px;
+}
+
+nav a{
+    text-decoration: none;
+    font-style: italic;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 10px;
+}
+
+main{
+    padding: 30px;
+}
+
+section{
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color: rgb(114, 148, 241);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section p{
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+section ul{
+    padding-left: 30px;
+    line-height: 2;
+}
+
+footer{
+    background-color: rgb(243, 194, 202);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 768px){
+    nav a{
+        font-size: 14px;
+        margin: 5px;
+    }
+
+    main{
+        padding: 15px;
+    }
+
+    section{
+        padding: 18px;
+    }
+
+    header h1{
+        font-size: 23px;
+    }
+}

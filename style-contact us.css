@@ -1,0 +1,118 @@
+*{
+    margin: 1.5;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background-color:rgb(241, 221, 225)
+    
+}
+
+header{
+    background-color: rgb(235, 170, 181);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+header h1{
+    font-size:30px;
+    letter-spacing:2.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    font-style: italic;
+    color:black;
+    font-weight:bold;
+    font-size: 18px;
+    padding: 8px 10px;
+}
+
+main{
+    padding:30px
+}
+section{
+    text-align:center;
+    font-size: 1.5em;
+    font-family: "Brush Script MT", "Segoe Script", 
+}   
+section h2{
+    font-size: 25px;
+    letter-spacing: 2px;
+    color: black;
+}
+
+section p{
+    font-size: 18px;
+    line-height: 1.5;
+    color: black;
+    margin-bottom: 10px;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button{
+    background-color: rgb(235, 170, 181);
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: rgb(235, 170, 181);
+    color: white;
+}
+
+footer{
+    background-color: rgb(235, 170, 181);
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top: 30px;
+}
+
+
+@media screen and (max-width: 768px){
+
+    nav a{
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    main{
+        padding: 15px;
+    }
+
+    form{
+        width: 100%;
+    }
+
+    header h1{
+        font-size: 23px;
+    }
+}

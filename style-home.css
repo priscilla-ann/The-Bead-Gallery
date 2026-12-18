@@ -1,0 +1,46 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:  rgba(225, 197, 202, 0.785);
+}
+header{
+    border-radius: 15px  ;
+    background-color: rgb(225, 197, 202);
+    text-align: center;
+    padding: 4px;
+}
+header h1{
+    font-size: 35px;
+    letter-spacing: 3px;
+    color: black;
+}
+nav a {
+    
+    text-decoration: none;
+    font-style: italic;
+    color:black;
+    margin: 30px;
+    font-weight:bold;
+    padding: 60px;
+}
+
+nav {
+    background-color: rgba(222, 198, 203, 0.71);
+    align-items: center;
+    
+    text-wrap: 35px;    
+}
+main{
+    text-align: center;
+    font-size: 3em;
+    font-family: "Brush Script MT", "Segoe Script", "Apple Chancery", cursive;
+}
+
+.detail {
+    text-align: center;
+}
+footer{
+    background-color: rgba(222, 198, 203, 0.71);
+    text-align: end;
+    padding:10px
+}
+
